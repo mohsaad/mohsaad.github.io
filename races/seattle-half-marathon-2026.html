@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Race report from the 2026 Seattle Half Marathon, a half marathon personal best in 1:40:10." />
+  <title>Seattle Half Marathon 2026 Race Report - Mohammad Saad</title>
+  <link rel="icon" href="../static/img/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="../static/css/theme.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+
+    :root {
+      --bg: #fafafa;
+      --surface: #fff;
+      --text: #1a1a1a;
+      --body: #444;
+      --muted: #777;
+      --border: #e4e4e4;
+      --accent: #0055cc;
+      --tag-bg: #f0f0f0;
+      --max: 760px;
+      --radius: 10px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 3rem 1.5rem 6rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+    main { max-width: var(--max); margin: 0 auto; }
+    a { color: var(--accent); }
+    .site-header { margin-bottom: 3.5rem; }
+    .header-inner { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.15rem; }
+    .avatar { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; }
+    .site-name { margin: 0; font-size: 1rem; font-weight: 800; letter-spacing: -.01em; }
+    .site-subtitle { color: var(--muted); font-size: .82rem; }
+    .nav-links { display: flex; gap: .65rem; flex-wrap: wrap; }
+    .nav-links a {
+      padding: .28rem .68rem;
+      border-radius: 999px;
+      background: var(--tag-bg);
+      color: var(--accent);
+      font-size: .82rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .nav-links a:hover { background: var(--accent); color: #fff; }
+
+    .eyebrow {
+      margin: 0 0 .85rem;
+      color: var(--accent);
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(2.45rem, 8vw, 4.6rem);
+      line-height: .98;
+      letter-spacing: -.06em;
+    }
+    .dek { max-width: 650px; margin: 1.35rem 0 1rem; color: var(--body); font-size: 1.14rem; }
+    .byline { margin: 0 0 2rem; color: var(--muted); font-size: .83rem; }
+    .pr-banner {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 1.4rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .pr-banner span { color: var(--muted); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .pr-banner strong { font-size: clamp(2rem, 8vw, 3.25rem); line-height: 1; letter-spacing: -.04em; }
+
+    .splits {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      margin: 1rem 0 4rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--surface);
+    }
+    .split { padding: .9rem .8rem; border-right: 1px solid var(--border); }
+    .split:last-child { border-right: 0; }
+    .split span { display: block; color: var(--muted); font-size: .65rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .split strong { display: block; margin-top: .08rem; font-size: 1rem; }
+
+    .contents {
+      margin: 0 0 4rem;
+      padding: 1.2rem 1.35rem;
+      border-left: 3px solid var(--accent);
+      background: var(--tag-bg);
+    }
+    .contents strong { display: block; margin-bottom: .45rem; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+    .contents-links { display: flex; flex-wrap: wrap; gap: .3rem 1rem; }
+    .contents a { font-size: .84rem; text-decoration: none; }
+
+    .story-section { margin: 0 0 4.5rem; scroll-margin-top: 2rem; }
+    .section-label { margin: 0 0 .25rem; color: var(--accent); font-size: .72rem; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+    h2 { margin: 0 0 1.35rem; font-size: 1.75rem; line-height: 1.2; letter-spacing: -.03em; }
+    h3 { margin: 2.2rem 0 .6rem; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; }
+    p { margin: 0 0 1rem; color: var(--body); }
+    ul { margin: .4rem 0 1.3rem; padding-left: 1.25rem; color: var(--body); }
+    li { margin-bottom: .35rem; }
+    .callout {
+      margin: 1.6rem 0;
+      padding: 1.25rem 1.35rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+    .callout h3 { margin-top: 0; }
+    .callout ul { margin-bottom: 0; }
+    /* Drafting placeholders: delete each .todo once it has been written. */
+    .todo {
+      padding: .75rem 1rem;
+      border: 1px dashed #d4a017;
+      border-radius: var(--radius);
+      background: #fff8e1;
+      color: #7a5a00;
+      font-size: .88rem;
+    }
+
+    figure { margin: 2rem 0; }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: #fff;
+    }
+    figcaption { margin-top: .55rem; color: var(--muted); font-size: .76rem; line-height: 1.45; }
+
+    .data-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem; margin: 1.5rem 0; }
+    .data-card { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    .data-card span { display: block; color: var(--muted); font-size: .66rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    .data-card strong { display: block; margin-top: .15rem; font-size: 1.2rem; }
+
+    .table-wrap { overflow-x: auto; margin: 1.5rem 0; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+    table { width: 100%; border-collapse: collapse; font-size: .86rem; font-variant-numeric: tabular-nums; }
+    th, td { padding: .55rem .8rem; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th:first-child, td:first-child { text-align: left; }
+    th { color: var(--muted); font-size: .66rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    td strong { color: var(--text); }
+
+    .closing { padding-top: 3.5rem; border-top: 1px solid var(--border); }
+    footer { margin-top: 5rem; color: var(--muted); font-size: .78rem; }
+
+    body.dark { --body: #aaa; }
+    body.dark .site-name { color: var(--text); }
+    body.dark .eyebrow,
+    body.dark .section-label { color: var(--accent); }
+    body.dark .pr-banner,
+    body.dark .splits,
+    body.dark .callout,
+    body.dark .data-card,
+    body.dark .table-wrap { background: #191919; }
+    body.dark .todo { background: #2a2410; color: #e8c766; }
+    body.dark figure img { background: #fff; }
+
+    @media (max-width: 620px) {
+      body { padding: 2rem 1rem 4rem; }
+      .site-header { margin-bottom: 2.75rem; }
+      .pr-banner { align-items: flex-end; }
+      .splits { grid-template-columns: repeat(2, 1fr); }
+      .split { border-bottom: 1px solid var(--border); }
+      .split:nth-child(2n) { border-right: 0; }
+      .split:last-child { border-bottom: 0; }
+      .data-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header class="site-header">
+    <div class="header-inner">
+      <img class="avatar" src="../images/profile_pic_bike.jpg" alt="Mohammad Saad" />
+      <div>
+        <p class="site-name">Mohammad Saad</p>
+        <div class="site-subtitle">Recreational endurance athlete</div>
+      </div>
+    </div>
+    <nav class="nav-links" aria-label="Site navigation">
+      <a href="../index.html">Home</a>
+      <a href="../writing.html">Writing</a>
+      <a href="../races.html">Race log</a>
+      <a href="../index.html#about">About</a>
+    </nav>
+  </header>
+
+  <article>
+    <header>
+      <p class="eyebrow">Race report · Half marathon</p>
+      <h1>Seattle Half Marathon<br />Race Report</h1>
+      <p class="dek">I ran the 2026 Seattle Half Marathon and set a new half marathon PR of 1:40:10, more than six and a half minutes faster than my previous best from the SF 2nd Half back in 2022.</p>
+      <p class="byline">November 29, 2026 · Seattle, Washington</p>
+
+      <div class="pr-banner">
+        <span>Finish time · New PR</span>
+        <strong>1:40:10</strong>
+      </div>
+      <div class="splits" aria-label="Race splits">
+        <div class="split"><span>5K</span><strong>24:12</strong></div>
+        <div class="split"><span>10K</span><strong>48:16</strong></div>
+        <div class="split"><span>15K</span><strong>1:11:58</strong></div>
+        <div class="split"><span>20K</span><strong>1:35:08</strong></div>
+        <div class="split"><span>Avg pace</span><strong>7:38/mi</strong></div>
+      </div>
+    </header>
+
+    <nav class="contents" aria-label="Report sections">
+      <strong>On this page</strong>
+      <div class="contents-links">
+        <a href="#overview">Overview</a><a href="#lead-up">Lead-up</a><a href="#morning">Race morning</a><a href="#early">Miles 1–4</a><a href="#middle">Miles 5–10</a><a href="#finish">Miles 11–13.1</a><a href="#data">The data</a><a href="#comparison">Past halves</a><a href="#next">What’s next</a>
+      </div>
+    </nav>
+
+    <section class="story-section" id="overview">
+      <p class="section-label">01</p>
+      <h2>Race Overview</h2>
+      <ul>
+        <li><strong>Event:</strong> Seattle Half Marathon</li>
+        <li><strong>Finish Time:</strong> 1:40:10 (chip)</li>
+        <li><strong>Previous PR:</strong> 1:46:54 — SF 2nd Half Marathon, 2022</li>
+        <li><strong>Goals:</strong>
+          <ul>
+            <li class="todo">TODO: list your goals going in (e.g. sub-1:45 ✅, sub-1:40 ❌ by 10 seconds).</li>
+          </ul>
+        </li>
+        <li><strong>5K splits:</strong>
+          <ul>
+            <li>0–5K — <strong>24:12</strong></li>
+            <li>5–10K — <strong>24:04</strong></li>
+            <li>10–15K — <strong>23:42</strong></li>
+            <li>15–20K — <strong>23:10</strong></li>
+            <li>20K–finish — <strong>5:02</strong></li>
+          </ul>
+        </li>
+      </ul>
+      <p>Every 5K was faster than the one before it. Even with a dropped hat at mile 1 and a calf cramp at mile 12.5, this was the best-paced half I’ve run.</p>
+      <p class="todo">TODO: a sentence or two on how you feel about the race overall.</p>
+    </section>
+
+    <section class="story-section" id="lead-up">
+      <p class="section-label">02</p>
+      <h2>Lead-Up and Goals</h2>
+      <p>At the end of my <a href="chicago-triathlon-2026.html#next">Chicago Triathlon report</a> I wrote that I wanted to get my half marathon into the 1:30–1:40 range, and that three months of dedicated run training might get me there. That was exactly three months ago.</p>
+      <p>The training itself wasn’t high volume. From August through race week I averaged around 14 miles a week, with a long run that topped out at 12 miles. Most of the gains came from quality work instead of mileage:</p>
+      <ul>
+        <li>12 miles with 30 minutes @ 7:30/mi (Nov 14)</li>
+        <li>2×15 minutes @ 7:30/mi (Nov 12)</li>
+        <li>20 minutes @ 7:15/mi on a hilly Kirkland loop (Nov 8)</li>
+        <li>3×6 minutes @ 7:20/mi as a race-week opener (Nov 19)</li>
+      </ul>
+      <p>Race week was light: an easy 7.5, the 3×6 workout, an easy 3.6, and a short shakeout the day before.</p>
+      <div class="callout">
+        <h3>Some concerns:</h3>
+        <p class="todo">TODO: weather, sleep, nutrition plan, gear, anything else on your mind the week of the race.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="morning">
+      <p class="section-label">03</p>
+      <h2>Race Morning</h2>
+      <p class="todo">TODO: wake-up time, breakfast, getting to the start, how you felt in the corral. (Watch started at 8:35.)</p>
+      <p>The course is mostly flat by Seattle standards, at about 344 ft of climbing according to my watch. It takes in the waterfront at Myrtle Edwards, the Ship Canal Trail, Fremont, Gas Works, the University Bridge, and Eastlake, with a few short, punchy climbs mixed in.</p>
+    </section>
+
+    <section class="story-section" id="early">
+      <p class="section-label">04</p>
+      <h2>Miles 1–4 — The Hat Incident</h2>
+      <p>About a mile in, I dropped my hat. I turned around, ran back for it, and rejoined the race. By my count it cost me about 30 seconds. My watch shows about 11 seconds of stopped time in mile 2, plus the extra distance of running back. My chip time was 1:40:10, so I’m going to count it.</p>
+      <p>The first mile was my slowest of the day at 8:02, mostly because it climbed about 100 ft early. My heart rate was still only around 167 average, so I was holding back. Mile 2 came back down the hill in 7:30, then I settled at 7:51–7:53 through miles 3 and 4 while my heart rate climbed into the mid-180s.</p>
+      <p class="todo">TODO: what was going through your head early on? Were you running to a pace plan or by feel?</p>
+    </section>
+
+    <section class="story-section" id="middle">
+      <p class="section-label">05</p>
+      <h2>Miles 5–10 — Locked In</h2>
+      <p>This is the part of the race I’m proudest of. From mile 5 through mile 10, every split fell between 7:33 and 7:42:</p>
+      <ul>
+        <li>Mile 5 — <strong>7:38</strong></li>
+        <li>Mile 6 — <strong>7:39</strong></li>
+        <li>Mile 7 — <strong>7:37</strong></li>
+        <li>Mile 8 — <strong>7:41</strong></li>
+        <li>Mile 9 — <strong>7:33</strong></li>
+        <li>Mile 10 — <strong>7:42</strong> (includes the short climb around 9.4)</li>
+      </ul>
+      <p>My heart rate sat at 186–190 the whole way, which is high for me. In my 2022 halves I averaged 177. This felt like the first time I raced a half instead of just running one hard.</p>
+      <p class="todo">TODO: how did this section feel? Crowds, the bridges, anyone you ran with?</p>
+    </section>
+
+    <section class="story-section" id="finish">
+      <p class="section-label">06</p>
+      <h2>Miles 11–13.1 — Cramp and Kick</h2>
+      <p>I started pushing at mile 11 and ran my fastest mile of the race there, 7:19. Mile 12 was 7:28. My heart rate went into the 190s and stayed there.</p>
+      <p>At 12.5 I felt the start of a calf cramp. I decided to push through it rather than back off, and ran mile 13 in 7:22. Over the last tenth of a mile I was running about 6:23/mi and putting out around 440 W, with my heart rate topping out at 200.</p>
+      <p class="todo">TODO: the finish line and how it felt to see the clock.</p>
+      <figure>
+        <img src="../race_images/seattle-half-2026/pace-elevation.png" alt="Chart showing pace and elevation across the Seattle Half Marathon, with the hat drop near mile 1.35 and the calf cramp at mile 12.5 marked" loading="lazy" />
+        <figcaption>Pace (rolling ~1 min) over elevation. The dips line up with the short climbs. The hat drop and the cramp are marked.</figcaption>
+      </figure>
+    </section>
+
+    <section class="story-section" id="data">
+      <p class="section-label">07</p>
+      <h2>What the Data Says</h2>
+      <div class="data-grid">
+        <div class="data-card"><span>Avg heart rate</span><strong>186 bpm</strong></div>
+        <div class="data-card"><span>Max heart rate</span><strong>200 bpm</strong></div>
+        <div class="data-card"><span>Avg running power</span><strong>372 W</strong></div>
+        <div class="data-card"><span>Avg cadence</span><strong>170 spm</strong></div>
+        <div class="data-card"><span>Elevation gain</span><strong>344 ft</strong></div>
+        <div class="data-card"><span>Relative Effort</span><strong>148</strong></div>
+      </div>
+
+      <h3>Mile splits</h3>
+      <figure>
+        <img src="../race_images/seattle-half-2026/mile-splits.png" alt="Bar chart of mile splits from 8:02 down to 7:19, with average heart rate per mile rising from 167 to 194" loading="lazy" />
+        <figcaption>Red = slower than 7:50, blue = 7:30–7:50, green = faster than 7:30. Heart rate rose steadily all race and never came back down.</figcaption>
+      </figure>
+
+      <h3>Heart rate</h3>
+      <ul>
+        <li>First half average — <strong>~184 bpm</strong>; second half — <strong>~191 bpm</strong>.</li>
+        <li>That’s about an 11 bpm rise from the first half to the second, compared with about 5 bpm in my 2022 halves. I was running much closer to my limit this time.</li>
+        <li>The calf cramp at 12.5 makes sense in that light: I was right at the edge.</li>
+      </ul>
+      <figure>
+        <img src="../race_images/seattle-half-2026/heart-rate.png" alt="Heart rate over elapsed time, climbing from about 170 early to the low 190s by the finish" loading="lazy" />
+      </figure>
+
+      <h3>Best efforts inside the race</h3>
+      <ul>
+        <li>Mile — <strong>7:15</strong></li>
+        <li>5K — <strong>22:50</strong></li>
+        <li>10K — <strong>46:34</strong>. That’s faster than my 46:55 at the Cherry Blossom 10K in April, in the middle of a half marathon.</li>
+        <li>10 mile — <strong>1:15:44</strong></li>
+        <li>Half marathon — <strong>1:39:56</strong> per Strava’s best effort. The watch measured 13.13 mi, so the official chip time is still 1:40:10.</li>
+      </ul>
+
+      <h3>Things I’d improve</h3>
+      <ul>
+        <li>Secure the hat, or don’t wear one. That’s 30 free seconds.</li>
+        <li>Start closer to goal pace. My heart rate in mile 1 was only around 167, so there was time to be had early.</li>
+        <li>Work out why I cramped. Cramping keeps showing up in my races (Wisconsin, Hawaii, Chicago, and now here), so electrolytes and fueling are worth a real look.</li>
+      </ul>
+    </section>
+
+    <section class="story-section" id="comparison">
+      <p class="section-label">08</p>
+      <h2>Compared to My Past Halves</h2>
+      <p>I pulled my last two open half marathons from Strava to see how this one compares:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th></th><th>Seattle 2026</th><th>SF 2nd Half 2022</th><th>Baltimore 2022</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Finish</td><td><strong>1:40:10</strong></td><td>1:46:54</td><td>1:52:34</td></tr>
+            <tr><td>Avg pace</td><td><strong>7:38/mi</strong></td><td>8:09/mi</td><td>8:30/mi</td></tr>
+            <tr><td>Elevation gain</td><td>344 ft</td><td>743 ft</td><td>619 ft</td></tr>
+            <tr><td>Avg / max HR</td><td><strong>186 / 200</strong></td><td>177 / 195</td><td>177 / 191</td></tr>
+            <tr><td>Mile-split spread (std dev)</td><td><strong>12 s</strong></td><td>30 s</td><td>22 s</td></tr>
+            <tr><td>2nd half vs 1st half</td><td>−1:39</td><td>−4:20</td><td>−1:11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <img src="../race_images/seattle-half-2026/half-comparison.png" alt="Line chart comparing mile splits across Seattle 2026, SF 2nd Half 2022, and Baltimore 2022" loading="lazy" />
+        <figcaption>Seattle is the flattest line by far. SF swings with its hills, and Baltimore’s long climb through miles 2–10 shows up clearly.</figcaption>
+      </figure>
+      <ul>
+        <li>All three were negative splits, but for different reasons. SF was front-loaded with hills, so the second half was naturally faster. Baltimore finished downhill after nine miles of climbing. Seattle was the only one where the negative split came from pacing rather than the course.</li>
+        <li>I finished fastest in all three: mile 13 was my quickest mile every time.</li>
+        <li>Average speed per heartbeat has gone up each race, from Baltimore to SF to Seattle. The courses are different enough that it’s not a perfect comparison, but the trend is real.</li>
+      </ul>
+    </section>
+
+    <section class="story-section closing" id="next">
+      <p class="section-label">09</p>
+      <h2>What’s next</h2>
+      <p>Two big goals for 2027:</p>
+      <ul>
+        <li><strong>Ironman 70.3 Victoria (May):</strong> going for sub-5. That’s a big jump from my 6:20 best, and it means a lot of bike volume over the winter. It also means finally getting fueling right.</li>
+        <li><strong>Chicago Marathon (October):</strong> going for 3:15. That’s roughly the marathon equivalent of a 1:33:30 half, so I need to take about another six and a half minutes off, mostly by building up a lot more mileage than the ~14 miles a week that got me here.</li>
+      </ul>
+      <p class="todo">TODO: closing thoughts.</p>
+    </section>
+  </article>
+
+  <footer><a href="../races.html">← Back to the race log</a> · Built with plain HTML &amp; CSS</footer>
+</main>
+<script src="../static/js/theme-toggle.js"></script>
+</body>
+</html>

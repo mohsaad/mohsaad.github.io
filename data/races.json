@@ -1,6 +1,17 @@
 [
   {
     "year": "2026",
+    "date": "November 29, 2026",
+    "type": "Half",
+    "name": "Seattle Half Marathon",
+    "sport": "Run",
+    "location": "Seattle, WA",
+    "time": "1:40:10",
+    "notes": "A new half marathon PR by 6:44. Every 5K faster than the last.",
+    "reportUrl": "races/seattle-half-marathon-2026.html"
+  },
+  {
+    "year": "2026",
     "date": "August 23, 2026",
     "type": "Olympic",
     "name": "SuperTri Chicago Triathlon",
