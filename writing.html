@@ -58,7 +58,9 @@ title: Writing
 
   <p class="intro">Notes and longer-form reflections, migrated from my Notion blog.</p>
 
-  {% assign writing_entries = site.posts | concat: site.data.writing_links | sort: "date" | reverse %}
+  {% assign no_links = "" | split: "," %}
+  {% assign extra_links = site.data.writing_links | default: no_links %}
+  {% assign writing_entries = site.posts | concat: extra_links | sort: "date" | reverse %}
   {% assign posts_by_year = writing_entries | group_by_exp: "post", "post.date | date: '%Y'" %}
   {% for year in posts_by_year %}
   <section class="year-group">
